@@ -1,4 +1,4 @@
 # Database Schema
 
-<img width="1138" alt="whevernote Schema" src="https://user-images.githubusercontent.com/87773454/161635994-06f5dcb5-6f7d-4e71-8531-15b10ceb4bbf.png">
+<img width="981" alt="Wherevernote schema" src="https://user-images.githubusercontent.com/87773454/161784497-5adac642-4f87-4dd1-a927-8852f03f3ab4.png">
 
